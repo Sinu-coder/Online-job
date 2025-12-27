@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* .container {
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+} */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #222;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* Animation */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
+
+.navbar {
+    width: 100%;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    z-index: 1000;
+}
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-box .logo {
+    background: #1E73DA;
+    color: white;
+    font-size: 22px;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo-box span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1E73DA;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* ---------------- DROPDOWN CORE ---------------- */
+.dropdown {
+    position: relative;
+}
+
+.drop-btn {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.arrow {
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+.dropdown:hover .arrow {
+    transform: rotate(180deg);
+}
+
+/* Dropdown hidden by default */
+.dropdown-menu {
+    position: absolute;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    top: 45px;
+    left: 0;
+
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.25s ease-in-out;
+}
+
+/* Dropdown appears */
+.dropdown:hover .dropdown-menu {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ---------------- MEGA MENU (JOBS) ---------------- */
+.large-dropdown {
+    width: 650px;
+    justify-content: space-between;
+}
+
+.dropdown-column {
+    width: 30%;
+}
+
+.dropdown-column h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0056d2;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 6px 0;
+    color: #333;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+    color: #0056d2;
+}
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+
+/* ---------------- SMALL DROPDOWN (TOOLS) ---------------- */
+.small-dropdown {
+    width: 180px;
+    flex-direction: column;
+}
+
+/* BUTTONS */
+.sign-btn {
+    background: #0056d2;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.sign-btn:hover {
+    background: #003c96;
+}
+
+
+@media (max-width: 1024px) {
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* NAV LINKS INSIDE HAMBURGER */
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 40px;
+    gap: 15px;
+
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  /* DROPDOWN INSIDE MOBILE */
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    padding: 10px 0;
+    width: 100%;
+    display: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  .large-dropdown {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .dropdown-column {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .arrow {
+    display: none;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .logo-box span {
+    font-size: 20px;
+  }
+
+  .sign-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.hot-jobs-section {
+    width: 100%;
+    padding: 18px 40px;
+    background: #f5f8ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    margin: 25px 0 10px;
+}
+
+.hot-jobs-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hot-jobs-line {
+    width: 4px;
+    height: 28px;
+    background: #0077b6;
+    border-radius: 5px;
+}
+.hot-jobs-text {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0b1a33;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.hot-jobs-btn {
+    background: #006b63;
+    color: white;
+    padding: 12px 26px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.15s;
+}
+.hot-jobs-btn:hover {
+    background: #00514a;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 576px) {
+  .hot-jobs-section {
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 18px;
+  }
+
+  .hot-jobs-text {
+    font-size: 18px;
+  }
+
+  .hot-jobs-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 480px) {
+  .hot-jobs-section {
+    padding: 14px 16px;
+  }
+
+  .hot-jobs-text {
+    font-size: 17px;
+  }
+
+  .hot-jobs-btn {
+    font-size: 14px;
+    padding: 11px;
+  }
+}
+@media (max-width: 420px) {
+  .hot-jobs-text {
+    font-size: 16px;
+  }
+
+  .hot-jobs-line {
+    height: 20px;
+  }
+
+  .hot-jobs-btn {
+    padding: 10px;
+    font-size: 13.5px;
+  }
+}
+@media (max-width: 380px) {
+  .hot-jobs-text {
+    font-size: 15px;
+  }
+
+  .hot-jobs-section {
+    padding: 12px 14px;
+  }
+
+  .hot-jobs-btn {
+    font-size: 13px;
+  }
+}
+@media (max-width: 320px) {
+  .hot-jobs-text {
+    font-size: 14px;
+  }
+
+  .hot-jobs-line {
+    width: 3px;
+    height: 18px;
+  }
+
+  .hot-jobs-btn {
+    padding: 9px;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+}

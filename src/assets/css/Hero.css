@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    width: 100%;
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #1167C4, #0A4CA9);
+    color: white;
+}
+
+.hero h1{
+    font-size:40px;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* SEARCH BAR */
+.search-area{
+    margin-top:40px;
+    width:60%;
+    margin-left:auto;
+    margin-right:auto;
+    display:flex;
+}
+
+.search-input{
+    width:100%;
+    padding:18px;
+    font-size:16px;
+    border:none;
+    outline:none;
+    border-radius:10px 0 0 10px;
+}
+
+.search-btn{
+    padding:18px 35px;
+    background:#255fff;
+    color:white;
+    border:none;
+    border-radius:0 10px 10px 0;
+    cursor:pointer;
+    font-size:18px;
+}

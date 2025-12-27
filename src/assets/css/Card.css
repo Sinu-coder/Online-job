@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.three-card-section{
+    width:100%;
+    padding:25px 0;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.card-box{
+    width:30%;
+    background:#ffffff;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+.card-header{
+    padding:15px 18px;
+    font-size:18px;
+    font-weight:700;
+    color:white;
+}
+
+.red2{ background:#e91e63; }
+.blue2{ background:#0b63d1; }
+.darkred2{ background:#c4172c; }
+
+.card-item{
+    padding:8px 16px;
+    border-bottom:1px solid #efefef;
+    cursor:pointer;
+}
+.card-item:hover{
+    background:#f5f8ff;
+}
+.card-title{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:2px;
+}
+.card-sub{
+    font-size:13px;
+    color:#666;
+}
+
+.card-footer{
+    text-align:center;
+    padding:12px;
+    font-size:15px;
+    font-weight:600;
+    color:#0b63d1;
+    cursor:pointer;
+}
+
+
+
+
+@media (max-width: 1200px) {
+  .three-card-section {
+    gap: 20px;
+  }
+
+  .card-box {
+    width: 32%;
+  }
+}
+
+
+@media (max-width: 992px) {
+  .three-card-section {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .card-box {
+    width: 48%;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .three-card-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .card-box {
+    width: 90%;
+  }
+
+  .card-header {
+    font-size: 17px;
+  }
+
+  .card-title {
+    font-size: 14px;
+  }
+
+  .card-sub {
+    font-size: 12px;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .three-card-section {
+    padding: 20px 0;
+    gap: 18px;
+  }
+
+  .card-box {
+    width: 95%;
+    border-radius: 10px;
+  }
+
+  .card-header {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .card-item {
+    padding: 10px 14px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .card-box {
+    /* width: 100%; */
+    border-radius: 8px;
+  }
+
+  .card-header {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .card-title {
+    font-size: 13px;
+  }
+
+  .card-sub {
+    font-size: 11px;
+  }
+
+  .card-footer {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

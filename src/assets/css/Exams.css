@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.color-grid-section {
+    width: 100%;
+    padding: 25px 0 10px 0;
+    display: flex;
+    justify-content: center;
+}
+.grid-wrapper {
+    width: 95%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.red {
+    background: #0086ff;
+}
+.grid-box {
+    padding: 18px 10px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    line-height: 1.3;
+    transition: 0.2s;
+}
+.grid-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+a:link {
+    color: #000000;
+    text-decoration: none;
+}
+.orange {
+    background: #0086ff;
+}
+.pink {
+    background: #0086ff;
+}
+.blue {
+    background: #0086ff;
+}
+.olive {
+    background: #377ee9;
+}
+.sky {
+    background: #0086ff;
+}
+.maroon {
+    background: #377ee9;
+}
+.green {
+    background: #377ee9;
+}
+
+
+
+@media (max-width: 1200px) {
+  .grid-wrapper {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .grid-box {
+    font-size: 19px;
+  }
+}
+
+
+@media (max-width: 992px) {
+  .grid-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+
+  .grid-box {
+    font-size: 18px;
+    padding: 16px 10px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .grid-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .grid-box {
+    font-size: 16px;
+    padding: 15px 10px;
+    border-radius: 8px;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .color-grid-section {
+    padding: 20px 0 5px;
+  }
+
+  .grid-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .grid-box {
+    font-size: 15px;
+    padding: 14px 8px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .grid-wrapper {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .grid-box {
+    font-size: 14px;
+    padding: 12px 6px;
+    line-height: 1.25;
+  }
+}

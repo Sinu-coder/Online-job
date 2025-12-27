@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    
+}
+
+
+    .site-footer {
+        background: #071a2f; 
+        color: #ffffff;
+        padding: 60px 0 25px 0;
+        font-family: Arial, sans-serif;
+        width: 100%;
+    }
+
+    .footer-wrapper {
+        max-width: 1300px;
+        margin: auto;
+        padding: 0 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .footer-column {
+        width: 280px;
+    }
+
+    .footer-title {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .footer-text {
+        color: #dbe2ef;
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 12px;
+    }
+
+    .footer-links a {
+        color: #dbe2ef;
+        font-size: 15px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .footer-links a:hover {
+        color: #59c1ff;
+    }
+
+    .social-icons {
+        display: flex;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .social-icons img {
+        width: 30px;
+        height: 30px;
+        background: #ffffff;
+        padding: 6px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .social-icons img:hover {
+        transform: scale(1.1);
+    }
+
+    .download-apps {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 10px;
+    }
+
+    .download-apps img {
+        width: 160px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .download-apps img:hover {
+        transform: scale(1.05);
+    }
+
+    
+    .footer-bottom {
+        text-align: center;
+        margin-top: 35px;
+        padding-top: 20px;
+        font-size: 14px;
+        color: #b8c6db;
+        border-top: 1px solid #143049;
+    }
+
+   
+    
+
+
+
+@media (max-width: 1200px) {
+  .footer-wrapper {
+    gap: 35px;
+  }
+
+  .footer-column {
+    width: 240px;
+  }
+
+  .footer-title {
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .site-footer {
+    padding: 50px 0 20px;
+  }
+
+  .footer-wrapper {
+    justify-content: space-between;
+  }
+
+  .footer-column {
+    width: 45%;
+  }
+
+  .footer-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .footer-text,
+  .footer-links a {
+    font-size: 14px;
+  }
+
+  .download-apps img {
+    width: 150px;
+  }
+}
+
+
+@media (max-width: 767px) {
+  .site-footer {
+    padding: 40px 0 20px;
+  }
+
+  .footer-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-column {
+    width: 100%;
+  }
+
+  .footer-title {
+    font-size: 18px;
+  }
+
+  .social-icons {
+    gap: 12px;
+  }
+
+  .download-apps {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .download-apps img {
+    width: 140px;
+  }
+}
+
+
+@media (max-width: 575px) {
+  .site-footer {
+    padding: 35px 0 18px;
+  }
+
+  .footer-title {
+    font-size: 17px;
+  }
+
+  .footer-text {
+    font-size: 13px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+  }
+
+  .social-icons img {
+    width: 28px;
+    height: 28px;
+    padding: 5px;
+  }
+
+  .download-apps {
+    flex-direction: column;
+  }
+
+  .download-apps img {
+    width: 130px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+    margin-top: 25px;
+  }
+}
+
